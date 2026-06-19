@@ -1,0 +1,22 @@
+node_modules
+dist
+dist-ssr
+*.local
+
+# artefactos de compilación de TS
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# carpeta de referencia clonada (solo para mirar estructura, no se despliega)
+demo_limalab/
+
+# material fuente de marca (JPEG originales)
+src_assets_original/
+500762166_122122081964815780_1994980474773514355_n.jpg
